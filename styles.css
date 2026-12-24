@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-container {
+    display: grid;
+    grid-template-columns: 15% 85%;
+}
+
+.main-container > div {
+    min-height: 100vh;
+}
+
+.main-container div {
+    border: 1px solid black;
+}
+
+.sidebar {
+    display: grid;
+    grid-template-rows: 10% 30% 15%;
+    row-gap: 30px;
+    background-color: #1992d4;
+}
+
+.main-apps {
+    display: grid;
+}
+
+.settings {
+    display: grid;
+}
+
+.main-content {
+    display: grid;
+    grid-template-rows: 18% 82%;
+}
+
+.upper-section {
+    display: grid;
+    grid-template-rows: 40% 60%;
+}
+
+.navigation {
+    display: grid;
+    grid-template-columns: 70% 30%;
+}
+
+.upper-right {
+    display: grid;
+    grid-template-columns: 20% 20% 60%;
+}
+
+.action-section {
+    display: grid;
+    grid-template-columns: 60% 40%;
+}
+
+.action-buttons {
+    display: grid;
+    grid-template-columns: 33.333% 33.333% 33.333%;
+}
+
+.greeting {
+    display: grid;
+    grid-template-columns: 20% 80%;
+}
+
+.lower-section {
+    display: grid;
+    grid-template-columns: 70% 30%;
+}
+
+.projects-section {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 33.33% 33.33% 33.33%;
+}
+
+.left-projects {
+    display: grid;
+    grid-template-rows: 10% 90%;
+}
+
+.right-feed {
+    display: grid;
+    grid-template-rows: 55% 45%;
+}
