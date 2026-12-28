@@ -24,6 +24,11 @@
     background-color: #1992d4;
 }
 
+.sidebar div {
+    padding-top: 20px;
+    padding-left: 20px;
+}
+
 .main-apps {
     display: grid;
 }
@@ -86,4 +91,54 @@
 .right-feed {
     display: grid;
     grid-template-rows: 55% 45%;
+}
+
+.logo {
+    font-size: 35px;
+    color: white;
+    font-family: Roboto;
+    font-weight: bold;
+}
+
+.logo p {
+    display: flex;
+    align-items: center;
+}
+
+.main-apps {
+    font-size: 25px;
+    color: white;
+    font-family: Roboto;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 1.5em;
+    height: 1.5em;
+    vertical-align: middle;
+    filter: brightness(0) invert(1);
+    margin-right: 18px
+}
+
+.main-apps img {
+    width: 1em;
+    height: 1em;
+    vertical-align: top;
+    filter: brightness(0) invert(1);
+    margin-right: 18px
+}
+
+.settings img {
+    width: 1em;
+    height: 1em;
+    vertical-align: top;
+    filter: brightness(0) invert(1);
+    margin-right: 18px
+}
+
+.settings {
+    font-size: 25px;
+    color: white;
+    font-family: Roboto;
+    font-weight: bold;
 }
