@@ -69,7 +69,7 @@
 
 .greeting {
     display: grid;
-    grid-template-columns: 20% 80%;
+    grid-template-columns: 15% 85%;
 }
 
 .lower-section {
@@ -141,4 +141,148 @@
     color: white;
     font-family: Roboto;
     font-weight: bold;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 0 64px;
+}
+
+.search img {
+    width: 32px;
+    height: 32px;
+}
+
+.search input {
+    flex: 1;
+    height: 40px;
+    border: none;
+    border-radius: 24px;
+    padding: 0 20px;
+    background: #e2e8f0;
+}
+
+.notifications {
+    display: flex;
+    align-items: center;
+}
+
+.notifications img {
+    flex: 1;
+    width: 32px;
+    height: 32px;
+}
+
+.profile-pic {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-pic img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.username {
+    display: flex;
+    align-items: center;
+}
+
+.username p {
+    font-weight: bold;
+    font-family: Roboto;
+    font-size: 22px;
+}
+
+.greeting-profile-pic {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 25px;
+}
+
+.greeting-profile-pic img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.greeting-message {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+}
+
+.greeting-message p {
+    font-family: Roboto;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+#hi {
+    font-size: 18px;
+}
+
+.new {
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.new button {
+    flex: 1;
+    border: none;
+    border-radius: 24px;
+    height: 50px;
+    width: 36px;
+    background-color: #1992d4;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Roboto;
+}
+
+.upload {
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.upload button {
+    flex: 1;
+    border: none;
+    border-radius: 24px;
+    height: 50px;
+    width: 36px;
+    background-color: #1992d4;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Roboto;
+}
+
+.share {
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.share button {
+    flex: 1;
+    border: none;
+    border-radius: 24px;
+    height: 50px;
+    width: 36px;
+    background-color: #1992d4;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Roboto;
 }
