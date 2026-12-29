@@ -13,10 +13,6 @@
     min-height: 100vh;
 }
 
-.main-container div {
-    border: 1px solid black;
-}
-
 .sidebar {
     display: grid;
     grid-template-rows: 10% 30% 15%;
@@ -82,6 +78,14 @@
     display: grid;
     grid-template-columns: 50% 50%;
     grid-template-rows: 33.33% 33.33% 33.33%;
+}
+
+.projects-section p {
+    color: #636363;
+}
+
+.projects-section .project-title {
+    color: black;
 }
 
 .left-projects {
@@ -297,9 +301,9 @@
 .projects-header p {
     font-family: Roboto;
     font-weight: 500;
-    font-size: 20px;
+    font-size: 25px;
     padding-left: 20px;
-    padding-top: 20px;
+    padding-top: 50px;
 }
 
 .projects-section {
@@ -343,4 +347,108 @@
     height: 25px;
     justify-content: center;
     align-items: bottom;
+}
+
+.announcements {
+    display: grid;
+    grid-template-rows: 18% 82%;
+}
+
+.announcmenets-header {
+    display: flex;
+    align-items: center;
+}
+
+.announcements-header p {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 25px;
+    padding-left: 20px;
+    padding-top: 50px;
+}
+
+.announcements-section {
+    display: flex;
+    padding: 20px;
+}
+
+.announcements-section > div {
+    flex: 1;
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.announcements-section .announcements-title {
+    font-family: Roboto;
+    font-weight: bold;
+    font-size: 18px;
+    color: black;
+}
+
+.announcements-section p {
+    color: #636363;
+}
+
+.announcements hr {
+    border: none;
+    border-top: 2px solid #ccc;
+    margin: 20px 0;
+}
+
+.trending {
+    display: grid;
+    grid-template-rows: 10% 90%;
+}
+
+.trending-header {
+    display: flex;
+    align-items: center;
+}
+
+.trending-header p {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 25px;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.trending-section {
+    padding: 20px;
+    display: flex;
+}
+
+.trending-section > div {
+    flex: 1;
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+}
+
+.trending-section img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.trending-profile {
+    display: flex;
+    align-items: center;
+}
+
+.trending-profile div {
+    padding-left: 10px;
+}
+
+.trending-description {
+    color: #636363;
+}
+
+.project-icons img, button, .sidebar p, .notifications img, .profile-pic img, .upper-right .username, .search img, .project-title, .announcements-title, .trending-profile {
+    cursor: pointer;
 }
