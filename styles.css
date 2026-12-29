@@ -75,6 +75,7 @@
 .lower-section {
     display: grid;
     grid-template-columns: 70% 30%;
+    background-color: #e2e8f0;
 }
 
 .projects-section {
@@ -179,6 +180,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    padding-left: 15px;
 }
 
 .profile-pic img {
@@ -285,4 +287,60 @@
     font-weight: bold;
     font-size: 20px;
     font-family: Roboto;
+}
+
+.projects-header {
+    display: flex;
+    align-items: center;
+}
+
+.projects-header p {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 20px;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.projects-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.projects-section > div {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    padding-top: 30px;
+    border-left: 10px solid #f0b429;
+    border-radius: 8px;
+}
+
+.projects-section .project-icons {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: auto;
+    gap: 20px;
+    border: none;
+}
+
+.projects-section p {
+    font-family: Roboto;
+    font-size: 18px;
+}
+
+.project-title {
+    font-weight: bold;
+}
+
+.projects-section img {
+    width: 25px;
+    height: 25px;
+    justify-content: center;
+    align-items: bottom;
 }
